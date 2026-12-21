@@ -32,6 +32,7 @@ function Navigator() {
       <Stack.Screen name="scan" options={{ title: 'Scan barcode' }} />
       <Stack.Screen name="add-food" options={{ title: 'How much?' }} />
       <Stack.Screen name="settings" options={{ title: 'Settings' }} />
+      <Stack.Screen name="sign-in" options={{ title: 'Sign in' }} />
     </Stack>
   );
 }

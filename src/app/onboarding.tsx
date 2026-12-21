@@ -23,6 +23,7 @@ import {
   type Sex,
 } from '@/lib/targets';
 import { toNumber } from '@/lib/parse';
+import { isCloudConfigured } from '@/lib/supabase';
 import { useApp } from '@/state/app-store';
 
 const STEPS = ['welcome', 'units', 'body', 'activity', 'goal', 'targets'] as const;
@@ -109,6 +110,9 @@ export default function OnboardingScreen() {
               </T>
             </Card>
             <Button label="Get started" onPress={next} />
+            {isCloudConfigured ? (
+              <Button label="I already have an account" kind="secondary" onPress={() => router.push('/sign-in')} />
+            ) : null}
           </View>
         )}
 
